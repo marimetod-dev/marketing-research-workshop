@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" shape-rendering="crispEdges" aria-label="Козочка">
+<path fill="#382a28" d="M24 28h8V12h8v12h16V12h8v16h8v40H64v12H32V68H24z"/><path fill="#ede0bd" d="M32 28h8v-8h8v8h8v-8h8v8h8v32H64v8H32v-8H24V36h8z"/><path fill="#b98b54" d="M32 20h8v8h-8zm24 0h8v8h-8z"/><path fill="#292024" d="M40 44h8v8h-8zm16 0h8v8h-8z"/><path fill="#e69b7e" d="M44 56h8v8h-8z"/><path fill="#fff4d8" d="M24 36h8v8h-8zm40 0h8v8h-8z"/><path fill="#8d684a" d="M36 68h8v12h-8zm20 0h8v12h-8z"/>
+</svg>
